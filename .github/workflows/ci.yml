@@ -16,7 +16,7 @@ jobs:
   node-quality:
     permissions:
       contents: read
-    uses: pirlruc/nodedevops/.github/workflows/node-quality.yml@52d746e815d2e7d193fed55d2a232c600f9222d7
+    uses: pirlruc/nodedevops/.github/workflows/node-quality.yml@0840bcd1d98663653883c778e6bdde5de34df1d4
     with:
       devops_ref: 52d746e815d2e7d193fed55d2a232c600f9222d7
       node_version: "24"
@@ -24,14 +24,14 @@ jobs:
   rust-quality:
     permissions:
       contents: read
-    uses: pirlruc/rustdevops/.github/workflows/rust-quality.yml@03c252f48142e39e145d616240c47a7c7747e362
+    uses: pirlruc/rustdevops/.github/workflows/rust-quality.yml@9d9177e06147e390d51d1f506f9897272fc89cc7
     with:
       devops_ref: 03c252f48142e39e145d616240c47a7c7747e362
 
   tauri-build:
     permissions:
       contents: read
-    uses: pirlruc/rustdevops/.github/workflows/tauri-build.yml@03c252f48142e39e145d616240c47a7c7747e362
+    uses: pirlruc/rustdevops/.github/workflows/tauri-build.yml@9d9177e06147e390d51d1f506f9897272fc89cc7
     with:
       devops_ref: 03c252f48142e39e145d616240c47a7c7747e362
       bundles: deb
