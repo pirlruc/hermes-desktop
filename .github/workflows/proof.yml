@@ -1,0 +1,17 @@
+name: proof
+on:
+  pull_request:
+permissions: {}
+jobs:
+  quality:
+    permissions:
+      contents: read
+    uses: pirlruc/rustdevops/.github/workflows/rust-quality.yml@f3198820523d390e1830d4290571a7c4c59747d1
+    with:
+      devops_ref: f3198820523d390e1830d4290571a7c4c59747d1
+  tauri:
+    permissions:
+      contents: read
+    uses: pirlruc/rustdevops/.github/workflows/tauri-build.yml@f3198820523d390e1830d4290571a7c4c59747d1
+    with:
+      devops_ref: f3198820523d390e1830d4290571a7c4c59747d1
